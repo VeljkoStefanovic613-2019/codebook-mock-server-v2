@@ -4,7 +4,7 @@ import auth from "json-server-auth";
 
 const server = express();
   
- 
+
 // CORS for browser requests (preflight + standard)
 server.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', 'http://localhost:3000');
